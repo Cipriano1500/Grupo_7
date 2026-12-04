@@ -8,7 +8,7 @@ Trabalho prático de Aprendizagem Profunda: desenvolver e avaliar modelos de cla
 |---|---|
 | Analtina Lopes Tyikongo | analtinalopes13@gmail.com |
 | Cipriano Camunga Chitumba | ciprianocchitumba@gmail.com |
-| Jemuel Chivinda | — |
+| Jemuel Chivinda |jchivinda28@gmail.com |
 | José Chicote Victor | josechicotevictor@gmail.com |
 
 Docentes indicados no enunciado: Miguel Rocha e Lázaro Makili.
