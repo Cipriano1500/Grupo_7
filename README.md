@@ -13,6 +13,10 @@ Trabalho prático de Aprendizagem Profunda: desenvolver e avaliar modelos de cla
 
 Docentes indicados no enunciado: Miguel Rocha e Lázaro Makili.
 
+## Apresentação
+
+[Vídeo da apresentação do trabalho](https://drive.google.com/drive/folders/1iZLeCEmaYj-gWUbBfjH42Ad5yyaTYpMW)
+
 ## Guia de avaliação
 
 1. Consulte `enunciadoTrabalho.pdf` e `instrucoes.pdf` para os objetivos, tarefas e formato da submissão.
